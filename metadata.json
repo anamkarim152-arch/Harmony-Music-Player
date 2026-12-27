@@ -1,0 +1,6 @@
+{
+  "name": "HarmonyMusicPlayer",
+  "description": "Premium offline Material 3 music player optimized for Android 14 with deep Gaussian-blur Now Playing artwork, weekly listening statistics, top tracks, albums, playlists, and lock-screen Media3 controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
